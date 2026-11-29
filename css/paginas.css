@@ -1,0 +1,248 @@
+/* Páginas interiores */
+.page-hero{position:relative;overflow:hidden;padding:160px 0 100px}
+.page-hero h1{font:700 140px/1.05 var(--display);letter-spacing:.05em;color:#4f4f4f}
+.page-hero .hero-sub{position:relative;margin-top:80px}
+.page-hero .hero-sub p{font:700 22px/1.7 var(--display);letter-spacing:0;color:var(--text)}
+.banner{height:520px;overflow:hidden}
+.banner video{width:100%;height:100%;object-fit:cover}
+
+.about-wrap{position:relative;overflow:hidden;padding-bottom:220px}
+.intro{display:grid;grid-template-columns:456px 1fr;gap:71px;align-items:start;padding:150px 115px 154px 0;position:relative}
+.intro img{width:456px;height:50px;object-fit:cover;object-position:right;margin-top:7px}
+.intro h2{font-size:80px;letter-spacing:4px;color:var(--text);margin:19px 0 15px}
+.commit h2{font-size:80px;letter-spacing:4px;color:var(--text);margin:14px 0 30px}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:43px;position:relative}
+.gallery img{width:100%;aspect-ratio:1;object-fit:cover}
+
+.timeline{background:var(--blue-2) url(../img/corporativo/fundo-sob-azul.png) center top/auto repeat;color:#fff;padding:90px 0}
+.tl-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;width:min(1170px,90%);margin:auto}
+.tl-col{display:flex;flex-direction:column;gap:50px}
+.tl-item{display:grid;grid-template-columns:150px 1fr;align-items:start}
+.tl-item b{grid-row:span 2;font:800 48px/1.1 var(--display);letter-spacing:3px;color:#00aeea}
+.tl-item h4{font:700 22px var(--display);letter-spacing:2px}
+.tl-item p{font:400 17px/28px var(--body);margin-top:24px}
+
+.wd{padding:100px 0 120px}
+.wd h2{font-size:80px;letter-spacing:4px;color:var(--text);margin:19px 0 87px}
+.wd-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.wd-col{display:grid;grid-template-columns:150px 1fr;align-items:start}
+.wd-col img{height:98px;width:auto;margin-top:-6px}
+.wd h3{font:700 22px var(--display);letter-spacing:2px;color:var(--text);margin-bottom:24px}
+.wd-col p{color:var(--text);margin-bottom:18px;line-height:27px}
+.wd li{color:var(--text);line-height:27px}
+.wd li::before{content:"#";color:var(--blue);font-weight:700;margin-right:6px}
+
+.team{background:var(--blue-2) url(../img/corporativo/fundo-sob-azul.png) center top/auto repeat;padding:95px 0 120px}
+.team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:30px 0;width:min(1212px,95%);margin:auto;text-align:center;color:#fff}
+.ph{position:relative;width:200px;height:190px;margin:0 auto 26px}
+.ph::before{content:"";position:absolute;left:0;bottom:0;width:200px;height:163px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 163'%3E%3Cpath d='M100 13.4 L187.5 156 H12.5 Z' fill='%23fff' stroke='%23fff' stroke-width='14' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat}
+.ph img{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:100%}
+.member h4{color:#00aeea;font:700 24px/1.15 var(--display)}
+.member p{font:400 16px/27px var(--body);margin-top:2px}
+
+.testi{position:relative;display:grid;padding:60px 0 70px;text-align:center}
+.slide{grid-area:1/1;max-width:1029px;margin:0 auto;padding:0 20px;opacity:0;visibility:hidden;transition:opacity .6s}
+.slide.on{opacity:1;visibility:visible}
+.slide img{width:128px;height:128px;border-radius:50%;margin:0 auto 38px}
+.slide h4{font:700 15px var(--body);color:#0087cc;text-transform:uppercase}
+.slide small{display:block;font:400 14px/25px 'Source Sans 3',sans-serif;color:#bebebe;margin:4px 0 24px}
+.slide p{font:300 24px/1.47 'Source Sans 3',sans-serif;color:var(--text);margin:0 auto 30px}
+.slide i{color:#0087cc;font-size:60px}
+.t-arrow{position:absolute;top:50%;transform:translateY(-50%);background:none;border:0;font-size:20px;color:#444;cursor:pointer}
+.t-arrow:hover{color:#0087cc}
+.t-prev{left:10px}.t-next{right:10px}
+
+.commit{padding:100px 0 120px}
+.commit .container{width:min(1170px,90%)}
+details{margin-bottom:10px}
+summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;height:56px;padding:0 24px;border:1px solid #000;font:500 15px var(--body);letter-spacing:1px;text-transform:uppercase;color:#000}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"+";display:grid;place-items:center;width:18px;height:18px;border-radius:3px;background:var(--blue);color:#fff;font:700 16px/1 var(--body)}
+details[open] summary{background:var(--blue);border-color:var(--blue);color:#fff;font-weight:700}
+details[open] summary::before{content:"−";background:#fff;color:var(--blue)}
+details>div{border:1px solid #000;margin-top:10px;padding:50px;font-size:16px;line-height:27px;color:var(--text)}
+details>div p{margin-bottom:18px}
+details>div ul{padding-left:40px;margin-bottom:22px}
+details>div li{list-style:disc;margin-bottom:6px}
+details>div .sp{margin-top:62px}
+details>div .h{margin-bottom:22px}
+details>div li::marker{font-size:.7em}
+
+/* Galeria: hover e ampliação */
+.g-item{position:relative;display:block;overflow:hidden}
+.g-item::before{content:"";position:absolute;inset:0;background:rgba(0,135,204,.85);opacity:0;transition:opacity .3s}
+.g-ico{position:absolute;top:50%;left:50%;width:42px;height:42px;margin:-21px 0 0 -21px;border-radius:50%;background:#444;color:#fff;display:grid;place-items:center;font-size:16px;opacity:0;transition:opacity .3s}
+.g-item:hover::before,.g-item:hover .g-ico{opacity:1}
+
+.lb{position:fixed;inset:0;z-index:200;background:rgba(0,0,0,.85);display:grid;place-items:center;opacity:0;visibility:hidden;transition:opacity .3s}
+.lb.on{opacity:1;visibility:visible}
+.lb img{max-width:min(75vw,720px);max-height:80vh}
+.lb button{position:absolute;background:none;border:0;color:#fff;cursor:pointer;font-size:20px;padding:12px}
+.lb-x{top:10px;right:16px;font-size:36px!important;line-height:1}
+.lb-p{left:10px;top:50%;transform:translateY(-50%)}
+.lb-n{right:10px;top:50%;transform:translateY(-50%)}
+
+/* ===== Centro de Reparações: slider ===== */
+.cr-slider{position:relative;height:700px;margin-top:97px;overflow:hidden;background:#fff}
+.cr-bgs,.cr-bg,.cr-layers,.cr-sl,.cr-tiles{position:absolute;inset:0}
+.cr-bg{background:center/cover no-repeat;opacity:0}
+.cr-bg.on{opacity:1}
+.cr-tiles{z-index:2;pointer-events:none}
+.cr-tile{position:absolute;overflow:hidden;opacity:0;transition:opacity .45s ease}
+.cr-tile>div{position:absolute;background-size:cover;background-position:center;background-repeat:no-repeat}
+.cr-tiles.go .cr-tile{opacity:1}
+.cr-layers{z-index:3}
+.cr-sl{visibility:hidden}
+.cr-sl.on{visibility:visible}
+
+/* camadas */
+.cr-l{position:absolute;left:calc(50% + var(--x));top:var(--y);color:#fff;white-space:nowrap;max-width:none}
+@keyframes crIn{
+  from{opacity:0;transform:translateX(-40px);clip-path:inset(-30px 100% -30px -30px)}
+  to{opacity:1;transform:none;clip-path:inset(-30px -30px -30px -30px)}
+}
+.cr-sl.on .cr-l{animation:crIn .7s cubic-bezier(.22,.8,.3,1) both;animation-delay:calc(var(--d,0) * 1ms)}
+.cr-sl.out .cr-l{animation:none;opacity:0;transform:translateX(-30px);transition:opacity .35s,transform .35s}
+
+/* textos (pesos confirmados pelas larguras medidas) */
+.cr-s1-t1{font:700 90px/106px var(--display)}
+.cr-s1-t2{font:400 52px/81px var(--display)}
+.cr-s1-t3{font:400 41px/66px var(--display)}
+.cr-s1-t3 b{font-weight:700}
+.cr-s1-t4{font:400 21px/24px var(--display);width:574px;text-align:center}
+.cr-s2-t1{font:900 69px/69px var(--display)}
+.cr-s2-t2{font:400 51px/80px var(--display)}
+.cr-s2-t3{font:400 40px/65px var(--display)}
+.cr-s2-t3 b{font-weight:800}
+.cr-s4-t1{font:700 89px/89px var(--display);color:#3f3f3f}
+.cr-s4-t2{font:400 33px/33px var(--display);letter-spacing:-.3px;color:#3f3f3f}
+.cr-s4-t3{font:800 23px/23px var(--display);color:#3f3f3f}
+
+/* setas (50×50; esquerda a 303px, direita a 302px) */
+.cr-arrow{position:absolute;z-index:4;top:50%;width:50px;height:50px;margin-top:-25px;border:0;background:none;cursor:pointer;opacity:0;transition:opacity .3s}
+.cr-slider:hover .cr-arrow{opacity:1}
+.cr-arrow::before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 50'%3E%3Cpath d='M31 8 17 25l14 17' fill='none' stroke='%23fff' stroke-width='1.6'/%3E%3C/svg%3E") center/50px 50px no-repeat}
+.cr-prev{left:303px}
+.cr-next{right:302px}
+.cr-next::before{transform:scaleX(-1)}
+
+/* pontos (12×12, ativo 32×12, margem 0 5px) */
+.cr-dots{position:absolute;z-index:4;left:0;right:0;bottom:20px;display:flex;justify-content:center}
+.cr-dot{width:12px;height:12px;margin:0 5px;padding:0;border:1px solid #009cdb;border-radius:6px;background:#fff;cursor:pointer;transition:width .3s,background .3s}
+.cr-dot.on{width:32px;background:#009cdb}
+
+/* ===== Centro de Reparações: faixa azul ===== */
+.cr-band{padding:90px 0;background:var(--blue-2) url(../img/corporativo/fundo-sob-azul.png) center top/auto repeat;color:#fff}
+.cr-eyebrow{font:700 16px/18px var(--display);letter-spacing:.05em;text-transform:uppercase;color:#00a7e1}
+.cr-band-title{margin-top:26px;max-width:1000px;font:700 50px/64px var(--display);letter-spacing:.05em}
+
+/* ===== Centro de Reparações: blocos texto + imagem ===== */
+.cr-blocks{padding-top:135px}
+.cr-block{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:100px;align-items:start;margin-bottom:131px}
+.cr-block:last-child{margin-bottom:0}
+
+.cr-txt h2{font:700 36px/53px var(--display);color:var(--text)}
+.cr-txt h2::after{content:"";display:block;width:107px;height:2px;margin:19px 0 15px;background:var(--blue)}
+.cr-txt p{font:400 16px/27px var(--body);color:var(--text)}
+.cr-tags{display:grid;grid-template-columns:289px 1fr;margin-top:51px}
+.cr-tags h3{font:400 24px/38px var(--display);color:var(--text);margin-right:10px}
+.cr-tags h3::before{content:"#";font-size:26px;font-weight:400;color:#0087cc}
+
+.cr-pic img{width:100%;height:auto}
+
+/* ===== Centro de Reparações: faixa dos 3 ícones ===== */
+.cr-feat{display:grid;grid-template-columns:repeat(3,1fr);padding:50px 0 49px;background:#fff;text-align:center}
+.cr-feat img{width:80px;height:80px;margin:0 auto 13px;object-fit:contain}
+.cr-feat p{font:700 17px/29px var(--display);letter-spacing:.1px;text-transform:uppercase;color:#474744}
+
+/* ===== Centro de Reparações: produtos em destaque ===== */
+.pr{position:relative;overflow:hidden;padding:153px 0 73px}
+.pr-head{text-align:center}
+.pr-eyebrow{font:700 16px/18px var(--display);letter-spacing:.05em;text-transform:uppercase;color:#0087cc}
+.pr-h{margin-top:25px;font:700 50px/59px var(--display);letter-spacing:.05em;color:#3c3950}
+
+/* carrossel: 5 cartões de 389px, ~40px mais largo do que a janela */
+.pr-car{position:relative;margin:72px -20px 0;--st:45ms}
+.pr-viewport{position:relative;height:551px}
+.pr-pg{position:absolute;inset:0;display:flex;visibility:hidden;--tx:500%}
+.pr-pg.cur{visibility:visible;--tx:0}
+.pr-pg.show{visibility:visible}
+.pr-pg.l{--tx:-500%}
+.pr-pg.r{--tx:500%}
+.pr-pg.nt .pr-card{transition:none!important}
+
+.pr-card{box-sizing:border-box;flex:0 0 20%;min-width:0;height:551px;padding:20px;text-align:center;transform:translateX(var(--tx));transition:transform .5s cubic-bezier(.25,.8,.25,1)}
+.pr-card:nth-child(1){--k:0}
+.pr-card:nth-child(2){--k:1}
+.pr-card:nth-child(3){--k:2}
+.pr-card:nth-child(4){--k:3}
+.pr-card:nth-child(5){--k:4}
+.pr-pg:not(.cur) .pr-card{transition-delay:calc(var(--k) * var(--st))}
+.pr-pg.cur .pr-card{transition-delay:calc((5 + var(--k)) * var(--st))}
+.pr-car.p .pr-pg:not(.cur) .pr-card{transition-delay:calc((4 - var(--k)) * var(--st))}
+.pr-car.p .pr-pg.cur .pr-card{transition-delay:calc((9 - var(--k)) * var(--st))}
+
+/* imagem (349×349) com zoom em hover; 2.ª imagem nos produtos com duas */
+.pr-img{position:relative;display:block;width:349px;height:349px;margin:0 auto;transition:transform .9s ease}
+.pr-img img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:contain}
+.pr-img.two img+img{display:none}
+.pr-card:hover .pr-img{transform:scale(1.08)}
+.pr-card:hover .pr-img.two img:first-child{display:none}
+.pr-card:hover .pr-img.two img+img{display:block}
+
+/* título e botão */
+.pr-title{margin-top:31px;font:700 16px/27px var(--body);text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pr-title a{color:#5f727f;transition:color .3s}
+.pr-card:hover .pr-title a{color:#54565a}
+.pr-card .pr-title a:hover{color:#0087cc}
+.pr-btn{display:inline-block;box-sizing:border-box;height:40px;margin:20px 6px 0;padding:0 17px;border:2px solid #444;font:700 16px/36px var(--body);color:#444;transition:background .3s,border-color .3s,color .3s}
+.pr-btn:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+
+/* setas (36×42) */
+.pr-arrow{position:absolute;z-index:3;top:174px;width:36px;height:42px;border:0;background:#474946;cursor:pointer;transition:background .3s}
+.pr-arrow:hover{background:var(--blue)}
+.pr-arrow::before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 42'%3E%3Cpath d='M22 15 15 21l7 6' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E") center/36px 42px no-repeat}
+.pr-prev{left:20px}
+.pr-next{right:20px}
+.pr-next::before{transform:scaleX(-1)}
+
+/* ===== Centro de Reparações: Retoma de equipamentos ===== */
+.cr-ret{height:419px;padding-top:144px;text-align:center;background:#06303d url(../img/centro/retoma-de-equipamentos.webp) center/cover no-repeat}
+.cr-ret-t{font:700 50px/59px var(--display);letter-spacing:.05em;color:#fff}
+.cr-ret-btn{display:block;width:fit-content;box-sizing:border-box;height:40px;margin:50px auto 0;padding:0 17px;border:2px solid #fff;font:700 14px/36px var(--body);text-transform:uppercase;color:#fff;transition:background .3s,color .3s}
+.cr-ret-btn:hover{background:#fff;color:var(--blue-2)}
+
+/* ===== Centro de Reparações: marcas ===== */
+.mk{padding:70px 0 82px;text-align:center}
+.mk-car{position:relative;height:100px;margin-top:73px}
+.mk-win{position:absolute;top:0;left:50%;width:1302px;height:100px;margin-left:-651px;overflow:hidden}
+.mk-track{display:flex}
+.mk-item{flex:0 0 20%;height:100px;display:flex;align-items:center;justify-content:center}
+.mk-item img{width:200px;max-width:none;height:auto}
+
+.mk-arrow{position:absolute;top:30px;width:40px;height:40px;border:0;background:#4f4f4c;cursor:pointer}
+.mk-arrow::before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M23 14 16 20l7 6' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E") center/40px 40px no-repeat}
+.mk-prev{left:calc(50% - 877.5px)}
+.mk-next{left:calc(50% + 837.5px)}
+.mk-next::before{transform:scaleX(-1)}
+
+/* ===== Centro de Reparações: CTA (variante do .cta) ===== */
+.cta-cr{padding:90px 0 106px}
+.cta-cr .container{width:min(1170px,90%)}
+.cta-cr h2{font-size:80px;line-height:90px;margin:18px 0 60px}
+
+/* ===== Cabeçalho das páginas interiores: faixa de triângulos e subtítulo ===== */
+.page-hero .hero-sub{gap:34px}
+.page-hero .hero-sub img{width:790px!important;height:62px!important;max-width:none;flex-shrink:0;object-fit:contain}
+
+/* ===== Assistência Técnica ===== */
+.at-hero{padding:150px 0 150px}
+.at-hero .hero-sub{margin-top:120px}
+.at-hero .hero-sub p{max-width:520px}
+.at-hero .watermark{left:auto;right:61px;transform:none;font-size:275px;letter-spacing:9px;color:#f7f7f7}
+.at-band .cr-band-title{max-width:1170px}
+.at-blocks{padding-top:130px}
+.at-block{display:grid;grid-template-columns:535px 535px;column-gap:42px;justify-content:center;align-items:start;margin-bottom:131px}
+.at-img img{width:100%;height:auto}
+
+.page-hero .watermark{font-size:420px}
