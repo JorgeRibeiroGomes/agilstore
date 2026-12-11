@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projetos | agilstore</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Maven+Pro:wght@400;500;700;800;900&family=Montserrat:wght@400;500;600;700&family=Source+Sans+3:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/paginas.css">
+</head>
+<body>
+<main>
+
+  <!-- Hero -->
+  <section class="page-hero pj-hero">
+    <span class="watermark">agilstore</span>
+    <div class="container"><h1>Projetos</h1></div>
+    <div class="hero-sub">
+      <img src="img/corporativo/triangulos.png" alt="">
+      <p>A traçar caminhos para a obtenção da excelência,<br>com o foco nos objetivos</p>
+    </div>
+  </section>
+
+  <!-- Faixa Azul com Filtros -->
+  <section class="pj-band">
+    <div class="container">
+      <div class="pj-filters">
+        <button class="pj-filter active" data-filter="*">VER TUDO</button>
+        <button class="pj-filter" data-filter="branding">Branding</button>
+        <button class="pj-filter" data-filter="design-grafico">Design Gráfico</button>
+        <button class="pj-filter" data-filter="e-commerce">E-commerce</button>
+        <button class="pj-filter" data-filter="foto-video">Foto &amp; Vídeo</button>
+        <button class="pj-filter" data-filter="pub">Publicidade</button>
+        <button class="pj-filter" data-filter="social-media">Social Media</button>
+        <button class="pj-filter" data-filter="website">Website</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Área do Portfólio -->
+  <section class="pj" id="pj">
+    <div class="container">
+      <div class="pj-intro">
+        <h2 class="pj-title">Projetos</h2>
+        <div class="pj-sep"></div>
+        <p class="pj-desc">Alguns clientes, que neste momento, já decidiram dar mais um passo na sua caminhada em direção à excelência.</p>
+      </div>
+
+      <!-- Grelha onde o JS injeta as imagens -->
+      <div class="pj-grid" id="pj-grid"></div>
+      
+      <div class="pj-empty" hidden>
+        <p>Nenhum projeto encontrado nesta categoria.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Final -->
+  <section class="cta cta-cr">
+    <span class="watermark">started</span>
+    <div class="container">
+      <p class="eyebrow">Damos vida à sua ideia!</p>
+      <h2>Está pronto para dar o passo seguinte?</h2>
+      <a href="#" class="btn light" data-popup>Contactar</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- Scripts -->
+<script src="js/layout.js"></script>
+<script src="js/script.js"></script>
+<script src="js/popup.js"></script>
+<!-- Biblioteca Isotope para o Mosaico -->
+<script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
+<script src="js/projetos.js"></script>
+</body>
+</html>
