@@ -382,3 +382,16 @@ details>div li::marker{font-size:.7em}
 .rv-card h3::after{content:"";display:block;width:36px;height:2px;margin-top:23px;background:var(--blue)}
 .rv-card p{grid-column:1;grid-row:2;margin-top:28px;font-size:16px;line-height:27px}
 .rv-card img{grid-column:2;grid-row:1 / 3;width:80px;height:80px;margin-top:25px;object-fit:contain}
+
+/* ===== Blog ===== */
+.bl{padding-top:150px;padding-bottom:130px}
+.bl-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px 40px}
+.bl-card{display:block}
+.bl-card img{width:100%;aspect-ratio:564/359;object-fit:cover;margin-bottom:28px}
+.bl-card time{display:block;font-size:14px;color:#bbb}
+.bl-card h3{font-size:16px;letter-spacing:1px;color:#222;margin:8px 0}
+.bl-card span{font-size:14px;color:var(--blue)}
+.bl-card:hover h3{color:var(--blue)}
+.bl-pag{display:flex;justify-content:center;gap:8px;margin-top:130px}
+.bl-pag button{width:38px;height:38px;border:2px solid #444;background:none;font:700 14px var(--body);color:#444;cursor:pointer}
+.bl-pag button.active{background:var(--blue);border-color:var(--blue);color:#fff}

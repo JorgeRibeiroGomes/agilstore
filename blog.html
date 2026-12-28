@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blog | agilstore</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Maven+Pro:wght@400;500;700;800&family=Montserrat:wght@400;500;600;700&family=Source+Sans+3:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/paginas.css">
+</head>
+<body>
+<main>
+
+  <section class="page-hero rv-hero">
+    <span class="watermark">agilstore</span>
+    <div class="container"><h1>Blog</h1></div>
+    <div class="hero-sub">
+      <img src="img/corporativo/triangulos.png" alt="">
+      <p>Novas informações para negócios, dicas e<br>tendências digitais</p>
+    </div>
+  </section>
+
+  <section class="pj-band">
+    <div class="container">
+      <div class="pj-filters">
+        <button class="pj-filter active" data-filter="*">Ver tudo</button>
+        <button class="pj-filter" data-filter="agencia">Agência Digital</button>
+        <button class="pj-filter" data-filter="informatica">Informática</button>
+        <button class="pj-filter" data-filter="noticias">Notícias</button>
+        <button class="pj-filter" data-filter="incentivos">Sistemas de Incentivos</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="bl container">
+    <div class="bl-grid" id="bl-grid"></div>
+    <nav class="bl-pag" aria-label="Paginação"></nav>
+    <p class="pj-empty" hidden>Nenhum artigo encontrado nesta categoria.</p>
+  </section>
+
+</main>
+
+<script src="js/layout.js"></script>
+<script src="js/script.js"></script>
+<script src="js/popup.js"></script>
+<script src="js/blog.js"></script>
+</body>
+</html>
