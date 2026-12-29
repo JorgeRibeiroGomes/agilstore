@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contactos | agilstore</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Maven+Pro:wght@400;500;700;800&family=Montserrat:wght@400;500;600;700&family=Source+Sans+3:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/paginas.css">
+</head>
+<body>
+<main>
+
+  <section class="page-hero rv-hero">
+    <span class="watermark">agilstore</span>
+    <div class="container"><h1>Contactos</h1></div>
+    <div class="hero-sub">
+      <img src="img/corporativo/triangulos.png" alt="">
+      <p>À distância de um clique, para atingir<br>os objetivos do seu negócio.</p>
+    </div>
+  </section>
+
+  <iframe class="ct-mapa" title="Mapa: agilstore" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+    src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d1495.7968203738321!2d-8.354232!3d41.426339!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0xe0e9cab2a23683e1!2sAgilstore!5e0!3m2!1spt-PT!2sus!4v1615285484188!5m2!1spt-PT!2sus"></iframe>
+
+  <section class="ct-info container">
+    <div>
+      <img src="img/contactos/icons-contactos-01.svg" alt="">
+      <h3>Morada</h3>
+      <p>Rua Central, Loja Nº261<br>Selho São Jorge<br>4835-314 Guimarães<br>Portugal</p>
+    </div>
+    <div>
+      <img src="img/contactos/icons-contactos-02.svg" alt="">
+      <h3>Contactos</h3>
+      <p><a href="tel:+351253527532">+351 253 527 532</a><small>(Chamada para a rede fixa nacional)</small>
+      <a href="tel:+351914370243">+351 914 370 243</a><small>(Chamada para a rede móvel nacional)</small>
+      <a href="mailto:geral@agilstore.pt">geral@agilstore.pt</a></p>
+    </div>
+    <div>
+      <img src="img/contactos/icons-contactos-03.svg" alt="">
+      <h3>Horário</h3>
+      <p>Segunda a Sexta:<br>9h00 às 12h30<br>14h00 às 19h00<br>Sábado: 9h00 às 12h30</p>
+    </div>
+  </section>
+
+  <img class="ct-foto" src="img/contactos/contactos2.webp" alt="Fachada da agilstore">
+
+  <section class="ct-fale">
+    <div class="intro ct-head">
+      <img src="img/corporativo/triangulos.png" alt="">
+      <div>
+        <p class="eyebrow">O seu limite deve ser o objetivo alcançado</p>
+        <h2>Fale connosco!</h2>
+      </div>
+    </div>
+    <div class="pp-box ct-form">
+      <form id="ct-form" novalidate>
+        <div class="pp-campos">
+          <input type="text" name="nome" placeholder="Nome*" required>
+          <input type="email" name="email" placeholder="Email*" required>
+          <input type="tel" name="contacto" placeholder="Contacto*" required>
+          <input type="text" name="assunto" placeholder="Assunto">
+        </div>
+        <textarea name="mensagem" placeholder="Mensagem"></textarea>
+        <label class="pp-ok"><input type="checkbox" required>
+          <span>Li e aceito a <a href="#" data-popup-priv><b>Política de Privacidade e Consentimento para tratamento de dados</b></a></span></label>
+        <p class="pp-rc">Este website é protegido pelo reCAPTCHA e a <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de Privacidade</a> e os <a href="https://policies.google.com/terms" target="_blank" rel="noopener noreferrer">Termos de Serviço</a> do Google aplicam-se.</p>
+        <button type="submit" class="pp-send">Enviar mensagem</button>
+        <div class="pp-msg" hidden></div>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<script src="js/layout.js"></script>
+<script src="js/script.js"></script>
+<script src="js/popup.js"></script>
+<script src="js/contactos.js"></script>
+</body>
+</html>

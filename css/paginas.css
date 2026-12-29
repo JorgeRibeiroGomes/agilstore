@@ -395,3 +395,18 @@ details>div li::marker{font-size:.7em}
 .bl-pag{display:flex;justify-content:center;gap:8px;margin-top:130px}
 .bl-pag button{width:38px;height:38px;border:2px solid #444;background:none;font:700 14px var(--body);color:#444;cursor:pointer}
 .bl-pag button.active{background:var(--blue);border-color:var(--blue);color:#fff}
+
+/* ===== Contactos ===== */
+.ct-mapa{display:block;width:100%;height:700px;border:0}
+.ct-info{display:grid;grid-template-columns:repeat(3,1fr);gap:92px;padding:100px 10px}
+.ct-info img{width:80px;height:80px;margin-bottom:32px}
+.ct-info h3{font-size:16px;letter-spacing:1px;text-transform:uppercase;margin-bottom:34px}
+.ct-info p{line-height:27px}
+.ct-info a{display:block}
+.ct-foto{display:block;width:100%;height:700px;object-fit:cover;object-position:center bottom}
+
+.ct-fale{padding-bottom:110px}
+.ct-head{padding:120px 0 60px}
+.ct-form{width:1170px;margin:0 auto;padding:0}
+.ct-form .pp-campos{row-gap:40px}
+.ct-form textarea{margin-top:40px}
