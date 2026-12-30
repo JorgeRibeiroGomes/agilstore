@@ -410,3 +410,11 @@ details>div li::marker{font-size:.7em}
 .ct-form{width:1170px;margin:0 auto;padding:0}
 .ct-form .pp-campos{row-gap:40px}
 .ct-form textarea{margin-top:40px}
+
+/* ===== Projetos: ajustes da grelha ===== */
+.pj{padding:150px 0 130px}
+.pj-grid{display:block;margin:0 -35px}
+.pj-intro,.pj-card{box-sizing:border-box;width:50%;padding:0 35px 50px}
+.pj-intro{float:left;margin:0}
+.pj-card-title{padding-top:32px;font-size:24px}
+.pj-card-title::after{width:50px}
